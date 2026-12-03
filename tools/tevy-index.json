@@ -1,0 +1,861 @@
+[
+ {
+  "slug": "bat",
+  "name": "Bat",
+  "category": "seasonal",
+  "tags": [
+   "halloween",
+   "bat",
+   "animal",
+   "flying",
+   "wings",
+   "rigged",
+   "animated",
+   "night",
+   "cave"
+  ],
+  "description": "Small brown bat with a 0.35 m wingspan. Thin leathery wings over finger bones, a furry body, big ears and tiny clawed feet. Animated flying (in place: move it at about 4 m/s) and hanging upside down by the feet.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.35,
+   "y": 0.041,
+   "z": 0.133
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "fly",
+    "duration": 0.267
+   },
+   {
+    "name": "hang",
+    "duration": 2.017
+   }
+  ],
+  "wind": false,
+  "preview": "/models/bat/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/bat/v1/lod0.glb",
+    "bytes": 461248,
+    "sha256": "dc1c018a06650a50c112fbd431b91ff6693d2169c1f701e2bf45fbdedd15e6c4",
+    "triangles": 4384
+   },
+   {
+    "lod": 1,
+    "path": "/models/bat/v1/lod1.glb",
+    "bytes": 156356,
+    "sha256": "94df6ad63855cc769ab028ba1f400e74d64e51ad1c0104ee04fd05c2aeb891d8",
+    "triangles": 1640
+   },
+   {
+    "lod": 2,
+    "path": "/models/bat/v1/lod2.glb",
+    "bytes": 61080,
+    "sha256": "8688f98500b9f534d03da62fb77f3a7e19fb3f9eb325e12b64253c6bad74b401",
+    "triangles": 400
+   }
+  ]
+ },
+ {
+  "slug": "dairy-cow",
+  "name": "Dairy Cow",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "cow",
+   "dairy cow",
+   "cattle",
+   "livestock",
+   "farm",
+   "rigged",
+   "animated",
+   "pasture",
+   "roadside"
+  ],
+  "description": "Black and white dairy cow, 1.45 m at the shoulder and 2.4 m long, polled, with yellow ear tags. A bony dairy frame with sharp hips, ribs and a large pink udder, ragged patches, short glossy hair and muddy legs. Walk and trot play in place: move it at 1.1 m/s walking and 2.6 m/s trotting.",
+  "license": "CC0-1.0",
+  "version": 2,
+  "changes": "Rebuilt anatomy (hip and pin bones, ribs, udder, dewlap, long bony face), ragged patches, dirt, short hair, eyes and ear tags.",
+  "created": "2026-10-27",
+  "updated": "2026-10-30",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.751,
+   "y": 1.498,
+   "z": 2.525
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 6.033
+   },
+   {
+    "name": "graze",
+    "duration": 5.033
+   },
+   {
+    "name": "trot",
+    "duration": 0.867
+   },
+   {
+    "name": "walk",
+    "duration": 1.3
+   }
+  ],
+  "wind": false,
+  "preview": "/models/dairy-cow/v2/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/dairy-cow/v2/lod0.glb",
+    "bytes": 2066640,
+    "sha256": "d2788dd56c326be88149bc1b08f15365e94c6a91f2f719c4c1bd981c4601f4bf",
+    "triangles": 24480
+   },
+   {
+    "lod": 1,
+    "path": "/models/dairy-cow/v2/lod1.glb",
+    "bytes": 712912,
+    "sha256": "4dd5e3d6770f7c262fbe775a8c0a9e83112d9978d2349f82938fba1de58dc8db",
+    "triangles": 7000
+   },
+   {
+    "lod": 2,
+    "path": "/models/dairy-cow/v2/lod2.glb",
+    "bytes": 222088,
+    "sha256": "8f18d6d4b7c9c49ba5292f4c7096589d8a50832e71bab4d9ab863f0b9d9920c0",
+    "triangles": 900
+   }
+  ]
+ },
+ {
+  "slug": "hooded-crow",
+  "name": "Hooded Crow",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "hooded crow",
+   "crow",
+   "bird",
+   "corvid",
+   "wildlife",
+   "rigged",
+   "animated",
+   "roadside"
+  ],
+  "description": "Hooded crow standing on the ground, 0.48 m long. Grey body with a black head, bib, wings, tail and bill. Animated idle (head turns and a small hop), peck and fly, a wing beat in place.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.961,
+   "y": 0.263,
+   "z": 0.443
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 5.033
+   },
+   {
+    "name": "fly",
+    "duration": 0.433
+   },
+   {
+    "name": "peck",
+    "duration": 2.433
+   }
+  ],
+  "wind": false,
+  "preview": "/models/hooded-crow/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/hooded-crow/v1/lod0.glb",
+    "bytes": 585308,
+    "sha256": "e675818525947cde35bbabaa5bfaeb037d84d5c8b11f8db2134cbd798a5f0cab",
+    "triangles": 8200
+   },
+   {
+    "lod": 1,
+    "path": "/models/hooded-crow/v1/lod1.glb",
+    "bytes": 226344,
+    "sha256": "8f7d6213f923e5a3e6328c2ee5d2b3c367b9a60dc694d97162dd2ac31feb7a36",
+    "triangles": 3200
+   },
+   {
+    "lod": 2,
+    "path": "/models/hooded-crow/v1/lod2.glb",
+    "bytes": 89104,
+    "sha256": "ed66d03462d59da80682008684fce8d1b65f2b416c97bec656ae3585364d3fe7",
+    "triangles": 900
+   }
+  ]
+ },
+ {
+  "slug": "manta-ray",
+  "name": "Manta Ray",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "manta ray",
+   "manta",
+   "ray",
+   "fish",
+   "ocean",
+   "underwater",
+   "sea life",
+   "coral reef",
+   "rigged",
+   "animated"
+  ],
+  "description": "Reef manta ray with a 4 m wingspan. Black back with blurred white shoulder patches, white belly with a few dark spots, rolled cephalic fins beside a wide mouth and a thin whip tail. The clips swim in place.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 4.028,
+   "y": 0.395,
+   "z": 2.586
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "swim",
+    "duration": 3.033
+   },
+   {
+    "name": "glide",
+    "duration": 4.033
+   }
+  ],
+  "wind": false,
+  "preview": "/models/manta-ray/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/manta-ray/v1/lod0.glb",
+    "bytes": 814644,
+    "sha256": "ba1f60c897ed04f2aa90461cbfab4bf88c5f3f23bf9cad33dd1fa088c3f2dad4",
+    "triangles": 19700
+   },
+   {
+    "lod": 1,
+    "path": "/models/manta-ray/v1/lod1.glb",
+    "bytes": 307756,
+    "sha256": "8ff7fb7bb9194b20ebe96f3dec6906a536c2af2891a22b0fc363d43935073899",
+    "triangles": 6498
+   },
+   {
+    "lod": 2,
+    "path": "/models/manta-ray/v1/lod2.glb",
+    "bytes": 88708,
+    "sha256": "b3f9d82b06cb2d5c81e8f3f01b604bd2dc7d837a5cee994ef05d7b3e72ef4cdc",
+    "triangles": 1598
+   }
+  ]
+ },
+ {
+  "slug": "moose",
+  "name": "Bull Moose",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "moose",
+   "elk",
+   "deer",
+   "wildlife",
+   "rigged",
+   "animated",
+   "antlers",
+   "forest",
+   "roadside"
+  ],
+  "description": "Adult bull moose, 2.0 m at the shoulder and 2.9 m long, with palmate antlers. Dark brown coat, pale grey-brown legs, humped withers, overhanging muzzle and bell. Walk and trot play in place: move it at 1.5 m/s walking and 4 m/s trotting.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-26",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 1.407,
+   "y": 2.441,
+   "z": 2.9
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 6.033
+   },
+   {
+    "name": "graze",
+    "duration": 5.033
+   },
+   {
+    "name": "trot",
+    "duration": 0.833
+   },
+   {
+    "name": "walk",
+    "duration": 1.233
+   }
+  ],
+  "wind": false,
+  "preview": "/models/moose/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/moose/v1/lod0.glb",
+    "bytes": 1613712,
+    "sha256": "76baecaaf8a3afdb22c1be29a6d2a21a495eff3e278e66dc062062ca05426318",
+    "triangles": 26000
+   },
+   {
+    "lod": 1,
+    "path": "/models/moose/v1/lod1.glb",
+    "bytes": 560684,
+    "sha256": "42540823dc064c98fc58f7d7a7166aa494d175b892b3716bfb06f24fa05a449d",
+    "triangles": 7000
+   },
+   {
+    "lod": 2,
+    "path": "/models/moose/v1/lod2.glb",
+    "bytes": 185740,
+    "sha256": "1e211785e64da0397d54e4ccac2c8b7233648c2024554906ab2744a9ac871e1b",
+    "triangles": 900
+   }
+  ]
+ },
+ {
+  "slug": "mountain-hare",
+  "name": "Mountain Hare",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "mountain hare",
+   "hare",
+   "wildlife",
+   "rigged",
+   "animated",
+   "meadow",
+   "roadside"
+  ],
+  "description": "Mountain hare in its grey-brown summer coat, 0.55 m long. Long black-tipped ears, big hind feet and a white tail, sitting upright at rest. The hop plays in place: move it at 4 m/s.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.199,
+   "y": 0.454,
+   "z": 0.451
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 4.033
+   },
+   {
+    "name": "hop",
+    "duration": 0.533
+   }
+  ],
+  "wind": false,
+  "preview": "/models/mountain-hare/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/mountain-hare/v1/lod0.glb",
+    "bytes": 557036,
+    "sha256": "acf4fda3777b4b7a7eb95c36e74f2d6e3e8ca5b38d30e549a6fc1fd06fff87bb",
+    "triangles": 7000
+   },
+   {
+    "lod": 1,
+    "path": "/models/mountain-hare/v1/lod1.glb",
+    "bytes": 232428,
+    "sha256": "557c5e89ab0da88b8d204203c355cea190de1f9036e30c5bc117b07bd92d9125",
+    "triangles": 3000
+   },
+   {
+    "lod": 2,
+    "path": "/models/mountain-hare/v1/lod2.glb",
+    "bytes": 92872,
+    "sha256": "9389f2c85238db433bcb7bd647cdc1476146bffda31462f2a33d124738d5019e",
+    "triangles": 700
+   }
+  ]
+ },
+ {
+  "slug": "pig",
+  "name": "Pig",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "pig",
+   "hog",
+   "swine",
+   "livestock",
+   "farm",
+   "rigged",
+   "animated",
+   "mud",
+   "village"
+  ],
+  "description": "Pink farm pig, 0.72 m at the shoulder and 1.5 m long. Sparse pale bristles over pink skin, upright ears, a flat snout, a curly tail and mud caked on the legs and belly. Walk plays in place: move it at 1 m/s.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-29",
+  "updated": "2026-10-29",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.535,
+   "y": 0.773,
+   "z": 1.79
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 6.033
+   },
+   {
+    "name": "root",
+    "duration": 4.033
+   },
+   {
+    "name": "walk",
+    "duration": 0.9
+   }
+  ],
+  "wind": false,
+  "preview": "/models/pig/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/pig/v1/lod0.glb",
+    "bytes": 1800964,
+    "sha256": "38030debd73aab864eb458ac70b4add4de776b76db84a44e539f63a2f80985ae",
+    "triangles": 16000
+   },
+   {
+    "lod": 1,
+    "path": "/models/pig/v1/lod1.glb",
+    "bytes": 608016,
+    "sha256": "fde43ac52ae6380e5393db61ab9120b0dab438655e751a1070210458f52d98eb",
+    "triangles": 5500
+   },
+   {
+    "lod": 2,
+    "path": "/models/pig/v1/lod2.glb",
+    "bytes": 191208,
+    "sha256": "13bc0f6c713f70d34ff961fc5cf201b253b9c1b00ed06c8b536521bff64f8a1b",
+    "triangles": 1000
+   }
+  ]
+ },
+ {
+  "slug": "red-fox",
+  "name": "Red Fox",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "red fox",
+   "fox",
+   "wildlife",
+   "rigged",
+   "animated",
+   "predator",
+   "forest",
+   "roadside"
+  ],
+  "description": "Red fox, 0.40 m at the shoulder with a 0.7 m body and a 0.4 m bushy white-tipped tail. Orange-red coat, white chin and chest, black lower legs and black ear backs. Walk and trot play in place: move it at 1 m/s walking and 2.5 m/s trotting.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.194,
+   "y": 0.606,
+   "z": 1.087
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 6.033
+   },
+   {
+    "name": "graze",
+    "duration": 5.033
+   },
+   {
+    "name": "trot",
+    "duration": 0.4
+   },
+   {
+    "name": "walk",
+    "duration": 0.667
+   }
+  ],
+  "wind": false,
+  "preview": "/models/red-fox/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/red-fox/v1/lod0.glb",
+    "bytes": 1475056,
+    "sha256": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+    "triangles": 11000
+   },
+   {
+    "lod": 1,
+    "path": "/models/red-fox/v1/lod1.glb",
+    "bytes": 550600,
+    "sha256": "901920897cc62ba153ffd0ba705d26f0ee0d6bca1d6f50ad7888ac8196ce5ccb",
+    "triangles": 4500
+   },
+   {
+    "lod": 2,
+    "path": "/models/red-fox/v1/lod2.glb",
+    "bytes": 204152,
+    "sha256": "2816831cdd73be58e732e03a9cc54b66696ed9b9022eee83324f6451bc34bb5a",
+    "triangles": 1000
+   }
+  ]
+ },
+ {
+  "slug": "reef-fish",
+  "name": "Reef Fish",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "fish",
+   "reef fish",
+   "tropical fish",
+   "ocean",
+   "underwater",
+   "sea life",
+   "coral reef",
+   "school",
+   "rigged",
+   "animated"
+  ],
+  "description": "Reef fish, 20 cm long, with a deep yellow body, slanting blue stripes and a long dorsal fin. A dark band runs through the eye and the fins carry blue rims. Built to be used in schools; the clips swim in place.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.039,
+   "y": 0.13,
+   "z": 0.204
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "swim",
+    "duration": 1.033
+   },
+   {
+    "name": "swim_fast",
+    "duration": 0.533
+   },
+   {
+    "name": "turn_L",
+    "duration": 1.033
+   }
+  ],
+  "wind": false,
+  "preview": "/models/reef-fish/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/reef-fish/v1/lod0.glb",
+    "bytes": 411888,
+    "sha256": "30b4e22a7942180731a74308127bbade8893957c372c58da7605dd0faa47d4e7",
+    "triangles": 2779
+   },
+   {
+    "lod": 1,
+    "path": "/models/reef-fish/v1/lod1.glb",
+    "bytes": 192104,
+    "sha256": "37f8a853094bb056e1fc99cf78b9d09aee613b59f8b2209742a59398c8051c69",
+    "triangles": 997
+   },
+   {
+    "lod": 2,
+    "path": "/models/reef-fish/v1/lod2.glb",
+    "bytes": 55488,
+    "sha256": "046a4dca750e9a617071f89cb805f2107dccbd03ac2392775187f0b22363655b",
+    "triangles": 296
+   }
+  ]
+ },
+ {
+  "slug": "reef-shark",
+  "name": "Reef Shark",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "shark",
+   "reef shark",
+   "grey reef shark",
+   "fish",
+   "ocean",
+   "underwater",
+   "sea life",
+   "coral reef",
+   "predator",
+   "rigged",
+   "animated"
+  ],
+  "description": "Grey reef shark, 1.8 m long. Grey back with a pale belly, dusky to black fin tips and a broad black edge on the tail. The clips swim in place.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.873,
+   "y": 0.648,
+   "z": 1.819
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "swim",
+    "duration": 2.033
+   },
+   {
+    "name": "swim_fast",
+    "duration": 1.033
+   },
+   {
+    "name": "turn_L",
+    "duration": 2.033
+   }
+  ],
+  "wind": false,
+  "preview": "/models/reef-shark/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/reef-shark/v1/lod0.glb",
+    "bytes": 1204712,
+    "sha256": "3546a8d9437bc4c9bdc8ca2c8ad2c3a3767534e9dd7d4ed3cfae07ec19034a24",
+    "triangles": 18399
+   },
+   {
+    "lod": 1,
+    "path": "/models/reef-shark/v1/lod1.glb",
+    "bytes": 453128,
+    "sha256": "54acb2daf3d4e214df2f716bd0c43dab0bbd7943d0dd5d8e5bdd06bbeabf0b31",
+    "triangles": 6196
+   },
+   {
+    "lod": 2,
+    "path": "/models/reef-shark/v1/lod2.glb",
+    "bytes": 111228,
+    "sha256": "a7125961abcd4ffc360c236327d2fc9883b1910b92bd31f46f5b2a4b5bc8e45e",
+    "triangles": 1493
+   }
+  ]
+ },
+ {
+  "slug": "reindeer",
+  "name": "Reindeer",
+  "category": "seasonal",
+  "tags": [
+   "christmas",
+   "winter",
+   "animals",
+   "reindeer",
+   "caribou",
+   "deer",
+   "animal",
+   "rigged",
+   "animated",
+   "antlers"
+  ],
+  "description": "Adult reindeer, 1.15 m at the shoulder and 1.7 m long, with large asymmetric antlers. Grey-brown coat with a pale shaggy neck mane, pale belly and rump, dark legs and broad hooves. Walk and trot play in place: move it at 1.2 m/s walking and 3.2 m/s trotting.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.57,
+   "y": 2.008,
+   "z": 1.57
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 6.033
+   },
+   {
+    "name": "graze",
+    "duration": 5.033
+   },
+   {
+    "name": "trot",
+    "duration": 0.633
+   },
+   {
+    "name": "walk",
+    "duration": 1
+   }
+  ],
+  "wind": false,
+  "preview": "/models/reindeer/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/reindeer/v1/lod0.glb",
+    "bytes": 1634604,
+    "sha256": "790273bb5c7b9204bf9537013c201c2b233e90db2be15e337f2821f083338ce3",
+    "triangles": 26998
+   },
+   {
+    "lod": 1,
+    "path": "/models/reindeer/v1/lod1.glb",
+    "bytes": 582680,
+    "sha256": "81530c28c8328400d00a6a9a870eee2645c040b603d99c10610841af93e37f8c",
+    "triangles": 7000
+   },
+   {
+    "lod": 2,
+    "path": "/models/reindeer/v1/lod2.glb",
+    "bytes": 198888,
+    "sha256": "d9c36acfeb7e4bb2a4d24a1b06c66424b24bbe9612e8e044d3141387a7ed68aa",
+    "triangles": 899
+   }
+  ]
+ },
+ {
+  "slug": "roe-deer",
+  "name": "Roe Deer",
+  "category": "animals",
+  "tags": [
+   "animal",
+   "roe deer",
+   "deer",
+   "buck",
+   "wildlife",
+   "rigged",
+   "animated",
+   "antlers",
+   "forest",
+   "roadside"
+  ],
+  "description": "Roe deer buck, 0.75 m at the shoulder and 1.2 m long, with short three-tined antlers. Red-brown summer coat, pale rump patch, black nose, white chin and large ears. Walk and trot play in place: move it at 1.2 m/s walking and 3 m/s trotting.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+   "x": 0.294,
+   "y": 1.239,
+   "z": 1.159
+  },
+  "parts": [],
+  "animations": [
+   {
+    "name": "idle",
+    "duration": 6.033
+   },
+   {
+    "name": "graze",
+    "duration": 5.033
+   },
+   {
+    "name": "trot",
+    "duration": 0.533
+   },
+   {
+    "name": "walk",
+    "duration": 0.867
+   }
+  ],
+  "wind": false,
+  "preview": "/models/roe-deer/v1/preview.webp",
+  "files": [
+   {
+    "lod": 0,
+    "path": "/models/roe-deer/v1/lod0.glb",
+    "bytes": 1215616,
+    "sha256": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+    "triangles": 12400
+   },
+   {
+    "lod": 1,
+    "path": "/models/roe-deer/v1/lod1.glb",
+    "bytes": 465916,
+    "sha256": "2761025c7be21b96af5b21493c3f8765c8219938c5ba50a7cff7cf65daecdce4",
+    "triangles": 4500
+   },
+   {
+    "lod": 2,
+    "path": "/models/roe-deer/v1/lod2.glb",
+    "bytes": 175340,
+    "sha256": "46dbe5fb4bb305f337328902511d1b716852c4e37f53149fa2fa04747586f7a9",
+    "triangles": 900
+   }
+  ]
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "wildlife",
+  "name": "Wildlife (1.11)",
+  "version": "2.0.0",
+  "author": "Jacob Rasmussen",
+  "description": "Real animals around you: red foxes, roe deer, mountain hares, hooded crows, reindeer, pigs, cows, moose and bats on land and in the air, reef fish, reef sharks and manta rays in the sea. Detailed animated models, every animal its own size, shade and voice, quiet natural sounds.",
+  "loaderApi": 5,
+  "minLoaderVersion": "0.9.5",
+  "singleplayerOnly": true,
+  "gameBuild": [
+    "be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"
+  ],
+  "entrypoint": "wildlife.WildlifeMod"
+}

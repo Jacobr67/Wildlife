@@ -1,0 +1,63 @@
+CREDITS AND LICENSE - Wildlife 2.0.0 (mod for EdenMods)
+=========================================================
+
+AUTHOR
+- Wildlife (code, animal behaviour, renderer, synthesized sounds, documentation): Jacob Rasmussen.
+
+LICENSE
+- Wildlife code and documentation: All rights reserved unless stated otherwise.
+- The animal models, textures and animations and the two recorded sounds listed below are CC0 1.0 (public domain
+  dedication, https://creativecommons.org/publicdomain/zero/1.0/) by their authors. They stay CC0 in this mod: you may
+  use them for anything. CC0 needs no attribution; the credits are given as thanks.
+
+3D ANIMALS (animals/<name>/: lod0-2.wm, color0-2.jpg, normal0-2.png)
+- From tevy (https://tevy.dev), "All assets are CC0 1.0"; licence per model checked in the site's own index
+  (https://tevy.dev/models.json: "license": "CC0-1.0"). Converted for this mod (tools/towm.mjs, tools/build_assets.py):
+  the glTF meshes, skeletons and animation clips are stored in the mod's own .wm format; the KTX2 textures are decoded
+  to JPEG (colour) and PNG (normal map with roughness in alpha). Shapes, textures and animations are otherwise unchanged.
+  Three levels of detail per animal, as published (colour textures up to 2048 x 2048 px).
+
+  * fox       "Red Fox" (tevy.dev/models/red-fox, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304
+  * deer      "Roe Deer" (tevy.dev/models/roe-deer, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136
+  * hare      "Mountain Hare" (tevy.dev/models/mountain-hare, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 acf4fda3777b4b7a7eb95c36e74f2d6e3e8ca5b38d30e549a6fc1fd06fff87bb
+  * crow      "Hooded Crow" (tevy.dev/models/hooded-crow, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 e675818525947cde35bbabaa5bfaeb037d84d5c8b11f8db2134cbd798a5f0cab
+  * reindeer  "Reindeer" (tevy.dev/models/reindeer, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 790273bb5c7b9204bf9537013c201c2b233e90db2be15e337f2821f083338ce3
+  * pig       "Pig" (tevy.dev/models/pig, version 1, updated 2026-10-29, CC0-1.0)
+              lod0.glb sha256 38030debd73aab864eb458ac70b4add4de776b76db84a44e539f63a2f80985ae
+  * cow       "Dairy Cow" (tevy.dev/models/dairy-cow, version 2, updated 2026-10-30, CC0-1.0)
+              lod0.glb sha256 d2788dd56c326be88149bc1b08f15365e94c6a91f2f719c4c1bd981c4601f4bf
+  * moose     "Bull Moose" (tevy.dev/models/moose, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 76baecaaf8a3afdb22c1be29a6d2a21a495eff3e278e66dc062062ca05426318
+  * bat       "Bat" (tevy.dev/models/bat, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 dc1c018a06650a50c112fbd431b91ff6693d2169c1f701e2bf45fbdedd15e6c4
+  * fish      "Reef Fish" (tevy.dev/models/reef-fish, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 30b4e22a7942180731a74308127bbade8893957c372c58da7605dd0faa47d4e7
+  * shark     "Reef Shark" (tevy.dev/models/reef-shark, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 3546a8d9437bc4c9bdc8ca2c8ad2c3a3767534e9dd7d4ed3cfae07ec19034a24
+  * manta     "Manta Ray" (tevy.dev/models/manta-ray, version 1, updated 2026-10-27, CC0-1.0)
+              lod0.glb sha256 ba1f60c897ed04f2aa90461cbfab4bf88c5f3f23bf9cad33dd1fa088c3f2dad4
+
+SOUNDS (sounds/*.ogg)
+- Cut and cleaned from CC0 1.0 recordings on Wikimedia Commons (licence checked through the Commons API, see
+  sound/cc0/SOURCES.json in the source):
+    * cow-moo-1: "Cow in Antefasy.wav" by Gasybeaugosse2020, CC0, https://commons.wikimedia.org/wiki/File:Cow_in_Antefasy.wav
+    * pig-squeal: "618483 foleyhaven piglet-squeal-01.flac" by Foleyhaven  https://freesound.org/people/Foleyhaven/, CC0, https://commons.wikimedia.org/wiki/File:618483_foleyhaven_piglet-squeal-01.flac
+- All other sounds are synthesized from scratch for this mod (sound/gen_sounds.py: oscillators, noise and filters;
+  no recordings or samples): fox barks, roe deer barks, crow caws, pig grunts, reindeer and moose grunts, the second cow
+  call, the hare's foot thump and the bat chirps. Fish, sharks and manta rays are silent.
+
+THIRD-PARTY SOFTWARE
+- None bundled in this mod. It requires EdenMods (Eden Mod Loader 0.9.5+), which bundles ASM 9.7.1 under the
+  BSD-3-Clause license (see CREDITS-LICENSE.txt in the loader download).
+
+GAME CONTENT AND AFFILIATION
+- No game files, game models, game code or other game content are included in this download. The animals are drawn
+  by this mod's own shader into the game's lighting pass at run time.
+- No Mojang content and no EdenLoader (GenerousMods) content is used.
+- Unofficial community project for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games.
+- All game content and trademarks belong to Osaris Games.
